@@ -8,7 +8,7 @@ It deploys one service, `projectmem`, from the Dockerfile in this repo, with a v
 
 ## What hosted projectmem is, and is not
 
-projectmem is local-first by design, and upstream ships it as a stdio subprocess only. This template adds a small HTTP front (`serve.py`) so MCP clients can reach the same server over the network. What you get is the 17 MCP tools: `get_summary`, `get_issue`, `search_events`, `precheck_file`, `get_context`, `get_plan`, `log_issue`, `record_attempt`, `record_fix`, `add_decision`, `add_note`, and the rest.
+projectmem is local-first by design, and upstream ships it as a stdio subprocess only. This template adds a small HTTP front (`serve.py`) so MCP clients can reach the same server over the network. What you get is the 19 MCP tools: `start_session`, `get_summary`, `get_issue`, `search_events`, `precheck_file`, `precheck_files`, `get_context`, `get_plan`, `log_issue`, `record_attempt`, `record_fix`, `add_decision`, `add_note`, and the rest.
 
 What you do not get is everything that needs the real repository next to the server: git hooks and the pre-commit warning, the file watcher, `pjm wrap`, the dashboards, and git-history staleness checks. For a single developer on one machine, `pip install projectmem` is the better setup. Use this template when the agent and the memory cannot share a filesystem.
 
